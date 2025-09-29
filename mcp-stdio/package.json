@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node client.js"
+    "start": "npx @modelcontextprotocol/inspector@0.16.2"
   },
   "author": "",
   "license": "ISC",
